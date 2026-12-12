@@ -134,19 +134,13 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #ec915c; 
-  width: 52.113%;
-" class="progress-item"></span><span style="
-  background-color: #000080; 
-  width: 41.924%;
-" class="progress-item"></span><span style="
-  background-color: #5686a5; 
-  width: 3.901%;
+  width: 96.194%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 1.773%;
+  width: 3.273%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.289%;
+  width: 0.533%;
 " class="progress-item"></span>
 </span>
 </div>
@@ -167,41 +161,9 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">52.11%</span>
+  <span class="percent">96.19%</span>
 </li>
 <li style="animation-delay: 300ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #000080;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">Lua</span>
-  <span class="percent">41.92%</span>
-</li>
-<li style="animation-delay: 450ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #5686a5;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">GLSL</span>
-  <span class="percent">3.90%</span>
-</li>
-<li style="animation-delay: 600ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -215,9 +177,9 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">1.77%</span>
+  <span class="percent">3.27%</span>
 </li>
-<li style="animation-delay: 750ms;">
+<li style="animation-delay: 450ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -231,7 +193,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Makefile</span>
-  <span class="percent">0.29%</span>
+  <span class="percent">0.53%</span>
 </li>
 
 
